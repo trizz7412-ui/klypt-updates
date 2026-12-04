@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-04T11:19:18Z",
+ "updated": "2026-12-04T11:21:11Z",
  "plans": [
   {
    "key": "monthly",
@@ -15,11 +15,11 @@
   {
    "key": "yearly",
    "name": "KLYPT — Anual",
-   "price": "35.00",
+   "price": "$35.00",
    "period": "año",
    "credits": null,
    "checkout": "https://tienda.getklypt.com/cart/clear?return_to=%2Fcart%2Fadd%3Fid%3D68974695874929%26quantity%3D1%26selling_plan%3D1080026825073%26return_to%3D%252Fcheckout",
-   "regular": "",
+   "regular": "$89.00",
    "badge": "Oferta de diciembre"
   }
  ],
