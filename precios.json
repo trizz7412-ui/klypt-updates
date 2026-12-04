@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-04T11:17:35Z",
+ "updated": "2026-12-04T11:19:18Z",
  "plans": [
   {
    "key": "monthly",
@@ -20,7 +20,7 @@
    "credits": null,
    "checkout": "https://tienda.getklypt.com/cart/clear?return_to=%2Fcart%2Fadd%3Fid%3D68974695874929%26quantity%3D1%26selling_plan%3D1080026825073%26return_to%3D%252Fcheckout",
    "regular": "",
-   "badge": ""
+   "badge": "Oferta de diciembre"
   }
  ],
  "packs": [],
